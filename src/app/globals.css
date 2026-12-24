@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary;
+  }
+}
+
+.recessed-well {
+  box-shadow: inset 0 1px 3px rgba(26, 29, 41, 0.06);
+}
+
+.editorial-shadow {
+  box-shadow: 0 20px 44px -12px rgba(26, 29, 41, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
